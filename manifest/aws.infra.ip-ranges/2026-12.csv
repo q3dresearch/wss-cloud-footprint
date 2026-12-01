@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+aws.infra.ip-ranges,https://ip-ranges.amazonaws.com/ip-ranges.json,2026-12-01T11:02:44Z,200,application/json,2759360,a5bf03124515e5767918dc5072f0b73457a75a12f03feb9e3806016792962f37,"""01ff9fd6c3badd5db2a603ace2c190f8""","Tue, 01 Dec 2026 09:27:29 GMT",changed,raw/aws.infra.ip-ranges/2026/12/20261201T110244Z-a5bf03124515.json.gz,,

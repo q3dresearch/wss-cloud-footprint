@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+peeringdb.networks.capacity,"https://www.peeringdb.com/api/netixlan?asn__in=16509,15169,8075,13335,54113,32934,31898,14061,20940&limit=5000&fields=asn,ix_id,name,speed,operational,is_rs_peer",2026-12-01T11:03:26Z,200,application/json,315746,25d178f927e547e1ce6881164f1d457d354119b7895438ff8c6972712d7c4a40,,,changed,raw/peeringdb.networks.capacity/2026/12/20261201T110326Z-25d178f927e5.json.gz,,

@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+aws.services.regional,https://api.regional-table.region-services.aws.a2z.com/index.json,2026-12-01T11:02:47Z,200,application/json,1418117,1eb204a9a9d40cafe06b6128afdab9d7fc9172d351badb5e8d0c87feef5a869c,"""6fd665adba162d3a3a82a86060d9f2a8""","Tue, 01 Dec 2026 10:30:59 GMT",changed,raw/aws.services.regional/2026/12/20261201T110247Z-1eb204a9a9d4.json.gz,,
